@@ -39,7 +39,7 @@ Amacımız, farklı disiplinlerdeki ilgi, bilgi ve becerilerimizi ortak projeler
 </picture>
 </h2>
 
-### Mekanik Tasarım ve Üretim (Mechanical Design & Manufacturing)
+### Mekanik Tasarım ve Üretim
 
 İnsansız hava araçlarının yapısal tasarımı, aerodinamik özellikleri ve üretim süreçleri üzerine çalışıyoruz.
 
@@ -49,7 +49,7 @@ Amacımız, farklı disiplinlerdeki ilgi, bilgi ve becerilerimizi ortak projeler
 - Üretim ve montaj süreçleri
 - Uçuşa yönelik mekanik iyileştirmeler
 
-### Elektronik ve Aviyonik (Electronics & Avionics)
+### Elektronik ve Aviyonik
 
 Uçuş kontrolü, güç yönetimi ve araç üzerindeki elektronik sistemlerin entegrasyonuyla ilgileniyoruz.
 
@@ -59,7 +59,7 @@ Uçuş kontrolü, güç yönetimi ve araç üzerindeki elektronik sistemlerin en
 - Telemetri ve haberleşme sistemleri
 - Donanım testleri ve sistem entegrasyonu
 
-### Yazılım ve Otonom Sistemler (Software & Autonomous Systems)
+### Yazılım ve Otonom Sistemler
 
 İHA'nın uçuş görevlerini gerçekleştirmesini sağlayan kontrol ve görev yazılımlarını geliştiriyoruz.
 
@@ -69,7 +69,7 @@ Uçuş kontrolü, güç yönetimi ve araç üzerindeki elektronik sistemlerin en
 - Görüntü işleme ve konum tespiti
 - Yer kontrol istasyonu geliştirme
 
-### Simülasyon ve Uçuş Operasyonları (Simulation & Flight Operations)
+### Simülasyon ve Uçuş Operasyonları 
 
 Geliştirdiğimiz sistemleri simülasyon ortamında ve gerçek uçuş koşullarında test ediyoruz.
 
