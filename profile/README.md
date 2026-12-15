@@ -1,6 +1,9 @@
 <div align="center">
 
-<img src="assets/banner.svg" alt="SEREN — Uçuş Sistemleri" width="100%">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/banner.svg">
+  <img src="assets/banner-light.svg" alt="SEREN — Uçuş Sistemleri" width="100%">
+</picture>
 
 **İnsansız Hava Araçları ve Havacılık Teknolojileri**
 
@@ -14,7 +17,12 @@
 
 </div>
 
-<h2 align="center"><img src="assets/heading-hakkimizda.svg" alt="Hakkımızda" width="800"></h2>
+<h2 align="center">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/heading-hakkimizda.svg">
+  <img src="assets/heading-hakkimizda-light.svg" alt="Hakkımızda" width="800">
+</picture>
+</h2>
 
 **SEREN**, Türk-Alman Üniversitesi bünyesinde faaliyet gösteren, insansız hava araçları ve havacılık teknolojileri üzerine çalışmalar yürüten bir öğrenci kulübü.
 
@@ -24,7 +32,12 @@ Farklı disiplinlerden öğrencileri bir araya getiren ekibimiz; insansız hava 
 
 Amacımız, farklı disiplinlerdeki bilgi ve becerilerimizi ortak projelerde bir araya getirerek havacılık ve insansız sistemler alanında kendimizi geliştirmek ve ortaya çalışan sistemler çıkarmaktır.
 
-<h2 align="center"><img src="assets/heading-calisma-alanlarimiz.svg" alt="Çalışma Alanlarımız" width="800"></h2>
+<h2 align="center">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/heading-calisma-alanlarimiz.svg">
+  <img src="assets/heading-calisma-alanlarimiz-light.svg" alt="Çalışma Alanlarımız" width="800">
+</picture>
+</h2>
 
 ### Mekanik Tasarım ve Üretim (Mechanical Design & Manufacturing)
 
@@ -66,7 +79,12 @@ Geliştirdiğimiz sistemleri simülasyon ortamında ve gerçek uçuş koşullar�
 - Uçuş testleri ve performans değerlendirmeleri
 - Uçuş kayıtlarının incelenmesi
 
-<h2 align="center"><img src="assets/heading-teknoloji-ve-araclar.svg" alt="Teknoloji ve Araçlar" width="800"></h2>
+<h2 align="center">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/heading-teknoloji-ve-araclar.svg">
+  <img src="assets/heading-teknoloji-ve-araclar-light.svg" alt="Teknoloji ve Araçlar" width="800">
+</picture>
+</h2>
 
 | Alan | Teknolojiler ve Araçlar |
 | :--- | :--- |
@@ -78,7 +96,12 @@ Geliştirdiğimiz sistemleri simülasyon ortamında ve gerçek uçuş koşullar�
 | **Geliştirme Ortamı** | Ubuntu Linux, Git, VS Code |
 | **Tasarım ve Üretim** | CAD, 3D Modelleme ve Prototipleme |
 
-<h2 align="center"><img src="assets/heading-gelistirme-surecimiz.svg" alt="Geliştirme Sürecimiz" width="800"></h2>
+<h2 align="center">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/heading-gelistirme-surecimiz.svg">
+  <img src="assets/heading-gelistirme-surecimiz-light.svg" alt="Geliştirme Sürecimiz" width="800">
+</picture>
+</h2>
 
 Projelerimizi tasarımdan uçuş testlerine kadar birbirini tamamlayan aşamalarla yürütüyoruz.
 
@@ -88,7 +111,12 @@ Projelerimizi tasarımdan uçuş testlerine kadar birbirini tamamlayan aşamalar
 4. **Simülasyon ve Test:** Uçuş öncesinde simülasyon ortamında testler gerçekleştiriyoruz.
 5. **Saha Uygulamaları:** Sistemi gerçek uçuş koşullarında deneyerek elde ettiğimiz sonuçlar doğrultusunda geliştirmeye devam ediyoruz.
 
-<h2 align="center"><img src="assets/heading-projelerimiz.svg" alt="Projelerimiz" width="800"></h2>
+<h2 align="center">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/heading-projelerimiz.svg">
+  <img src="assets/heading-projelerimiz-light.svg" alt="Projelerimiz" width="800">
+</picture>
+</h2>
 
 Aktif uçuş kontrol yazılımları ve yer kontrol istasyonu gibi operasyonel sistemlerimiz geliştirme ve güvenlik gereksinimleri doğrultusunda özel (private) depolarda tutulmaktadır.
 

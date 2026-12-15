@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 44" width="800" height="44" role="img" aria-label="TEKNOLOJİ VE ARAÇLAR">
+    <defs>
+      <linearGradient id="l" x1="0" y1="0" x2="1" y2="0">
+        <stop offset="0" stop-color="#a67c1f" stop-opacity="0"/>
+        <stop offset="1" stop-color="#a67c1f"/>
+      </linearGradient>
+      <linearGradient id="r" x1="0" y1="0" x2="1" y2="0">
+        <stop offset="0" stop-color="#a67c1f"/>
+        <stop offset="1" stop-color="#a67c1f" stop-opacity="0"/>
+      </linearGradient>
+    </defs>
+    <rect x="40" y="21.4" width="172.0" height="1.2" fill="url(#l)"/>
+    <rect x="588.0" y="21.4" width="172.0" height="1.2" fill="url(#r)"/>
+    <path d="M226.0 22 l5 -5 l5 5 l-5 5 z" fill="#a67c1f"/>
+    <path d="M574.0 22 l5 -5 l5 5 l-5 5 z" fill="#a67c1f"/>
+    <text x="400" y="28" text-anchor="middle" textLength="296" lengthAdjust="spacing" font-family="Cinzel, 'Trajan Pro', Georgia, 'Times New Roman', serif" font-size="18" fill="#1e3a6e">TEKNOLOJİ VE ARAÇLAR</text>
+  </svg>
+  
