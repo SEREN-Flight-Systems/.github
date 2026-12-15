@@ -24,7 +24,7 @@
 </picture>
 </h2>
 
-**SEREN**, Türk-Alman Üniversitesi bünyesinde faaliyet gösteren, insansız hava araçları ve havacılık teknolojileri üzerine çalışmalar yürüten bir öğrenci kulübü.
+**SEREN**, Türk-Alman Üniversitesi bünyesinde faaliyet gösteren, insansız hava araçları ve havacılık teknolojileri üzerine çalışmalar yürüten bir öğrenci kulübüdür.
 
 Farklı disiplinlerden öğrencileri bir araya getiren ekibimiz; insansız hava araçlarının tasarımı, üretimi, elektronik sistemleri, uçuş kontrolü ve otonom görev yazılımları üzerine çalışmaktadır.
 
