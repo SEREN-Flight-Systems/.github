@@ -1,22 +1,20 @@
 <div align="center">
 
-# SEREN Flight Systems
+<img src="assets/banner.svg" alt="SEREN — Uçuş Sistemleri" width="100%">
 
 **İnsansız Hava Araçları ve Havacılık Teknolojileri**
 
-![ROS 2](https://img.shields.io/badge/ROS_2-22314E?style=for-the-badge&logo=ros&logoColor=white)
-![PX4](https://img.shields.io/badge/PX4_Autopilot-0055A4?style=for-the-badge)
-![MAVLink](https://img.shields.io/badge/MAVLink-1E293B?style=for-the-badge)
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
-![PySide6](https://img.shields.io/badge/PySide6_/_Qt_6-41CD52?style=for-the-badge&logo=qt&logoColor=white)
-![Gazebo](https://img.shields.io/badge/Gazebo_Harmonic-F58113?style=for-the-badge)
+![ROS 2](https://img.shields.io/badge/ROS_2-Humble-1e3a6e?style=flat&labelColor=0d1830&logo=ros&logoColor=white)
+![Autopilot](https://img.shields.io/badge/Autopilot-PX4-1f7a78?style=flat&labelColor=0d1830)
+![Protokol](https://img.shields.io/badge/Protokol-MAVLink-8a6d1f?style=flat&labelColor=0d1830)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat&labelColor=0d1830&logo=python&logoColor=white)
+![C++](https://img.shields.io/badge/C++-00599C?style=flat&labelColor=0d1830&logo=cplusplus&logoColor=white)
+![YKİ](https://img.shields.io/badge/YKİ-PySide6_/_Qt_6-2f7d3c?style=flat&labelColor=0d1830&logo=qt&logoColor=white)
+![Simülasyon](https://img.shields.io/badge/Sim%C3%BClasyon-Gazebo_Harmonic-b5651d?style=flat&labelColor=0d1830)
 
 </div>
 
----
-
-## Hakkımızda
+<h2 align="center"><img src="assets/heading-hakkimizda.svg" alt="Hakkımızda" width="800"></h2>
 
 **SEREN**, Türk-Alman Üniversitesi bünyesinde faaliyet gösteren, insansız hava araçları ve havacılık teknolojileri üzerine çalışmalar yürüten bir öğrenci kulübü.
 
@@ -26,9 +24,7 @@ Farklı disiplinlerden öğrencileri bir araya getiren ekibimiz; insansız hava 
 
 Amacımız, farklı disiplinlerdeki bilgi ve becerilerimizi ortak projelerde bir araya getirerek havacılık ve insansız sistemler alanında kendimizi geliştirmek ve ortaya çalışan sistemler çıkarmaktır.
 
----
-
-## Çalışma Alanlarımız
+<h2 align="center"><img src="assets/heading-calisma-alanlarimiz.svg" alt="Çalışma Alanlarımız" width="800"></h2>
 
 ### Mekanik Tasarım ve Üretim (Mechanical Design & Manufacturing)
 
@@ -70,9 +66,7 @@ Geliştirdiğimiz sistemleri simülasyon ortamında ve gerçek uçuş koşullar�
 - Uçuş testleri ve performans değerlendirmeleri
 - Uçuş kayıtlarının incelenmesi
 
----
-
-## Teknoloji ve Araçlar
+<h2 align="center"><img src="assets/heading-teknoloji-ve-araclar.svg" alt="Teknoloji ve Araçlar" width="800"></h2>
 
 | Alan | Teknolojiler ve Araçlar |
 | :--- | :--- |
@@ -84,9 +78,7 @@ Geliştirdiğimiz sistemleri simülasyon ortamında ve gerçek uçuş koşullar�
 | **Geliştirme Ortamı** | Ubuntu Linux, Git, VS Code |
 | **Tasarım ve Üretim** | CAD, 3D Modelleme ve Prototipleme |
 
----
-
-## Geliştirme Sürecimiz
+<h2 align="center"><img src="assets/heading-gelistirme-surecimiz.svg" alt="Geliştirme Sürecimiz" width="800"></h2>
 
 Projelerimizi tasarımdan uçuş testlerine kadar birbirini tamamlayan aşamalarla yürütüyoruz.
 
@@ -96,9 +88,7 @@ Projelerimizi tasarımdan uçuş testlerine kadar birbirini tamamlayan aşamalar
 4. **Simülasyon ve Test:** Uçuş öncesinde simülasyon ortamında testler gerçekleştiriyoruz.
 5. **Saha Uygulamaları:** Sistemi gerçek uçuş koşullarında deneyerek elde ettiğimiz sonuçlar doğrultusunda geliştirmeye devam ediyoruz.
 
----
-
-## Projelerimiz
+<h2 align="center"><img src="assets/heading-projelerimiz.svg" alt="Projelerimiz" width="800"></h2>
 
 Aktif uçuş kontrol yazılımları ve yer kontrol istasyonu gibi operasyonel sistemlerimiz geliştirme ve güvenlik gereksinimleri doğrultusunda özel (private) depolarda tutulmaktadır.
 

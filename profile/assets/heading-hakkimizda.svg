@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 44" width="800" height="44" role="img" aria-label="HAKKIMIZDA">
+  <defs>
+    <linearGradient id="l" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#c9a24b" stop-opacity="0"/>
+      <stop offset="1" stop-color="#d9b866"/>
+    </linearGradient>
+    <linearGradient id="r" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#d9b866"/>
+      <stop offset="1" stop-color="#c9a24b" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <rect x="40" y="21.4" width="247.0" height="1.2" fill="url(#l)"/>
+  <rect x="513.0" y="21.4" width="247.0" height="1.2" fill="url(#r)"/>
+  <path d="M301.0 22 l5 -5 l5 5 l-5 5 z" fill="#d9b866"/>
+  <path d="M499.0 22 l5 -5 l5 5 l-5 5 z" fill="#d9b866"/>
+  <text x="400" y="28" text-anchor="middle" textLength="146" lengthAdjust="spacing" font-family="Cinzel, 'Trajan Pro', Georgia, 'Times New Roman', serif" font-size="18" fill="#d9b866">HAKKIMIZDA</text>
+</svg>
