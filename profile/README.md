@@ -28,9 +28,9 @@
 
 Farklı disiplinlerden öğrencileri bir araya getiren ekibimiz; insansız hava araçlarının tasarımı, üretimi, elektronik sistemleri, uçuş kontrolü ve otonom görev yazılımları üzerine çalışmaktadır.
 
-Çalışmalarımızda özellikle sabit kanatlı İHA sistemlerine odaklanıyor; mekanik tasarımdan aviyonik entegrasyona, yazılım geliştirmeden uçuş testlerine kadar farklı aşamaları ekip çalışmasıyla yürütüyoruz.
+Çalışmalarımızda özellikle sabit kanatlı İHA sistemlerine odaklanıyoruz. Mekanik tasarımdan aviyonik entegrasyona, yazılım geliştirmeden uçuş testlerine kadar farklı aşamaları ekip çalışmasıyla yürütüyoruz.
 
-Amacımız, farklı disiplinlerdeki bilgi ve becerilerimizi ortak projelerde bir araya getirerek havacılık ve insansız sistemler alanında kendimizi geliştirmek ve ortaya çalışan sistemler çıkarmaktır.
+Amacımız, farklı disiplinlerdeki ilgi, bilgi ve becerilerimizi ortak projelerde bir araya getirerek havacılık ve otonom sistemler alanlarında kendimizi geliştirmek ve ortaya çalışan ürünler çıkarmaktır.
 
 <h2 align="center">
 <picture>
